@@ -66,24 +66,26 @@ Es claro que esta reacci\'on no puede producirse m\'as r\'apidamente que el n\'u
 \begin{equation}
  Z_{AB}= \left( \frac{ \sigma_A+ \sigma_B }{2}\right)^2 \sqrt[2]{\frac{8 \pi(m_a+m_b)\textbf{k}T }{m_Am_B}} n_An_B 
 \end{equation}
-donde $\sigma_A$ y $\sigma_B$  son los di\'ametros moleculares, $m_A$ y $m_B$ las masa moleculares, y $n_A$ y $n_B$ el n\'umero de mol\'eculas de A y B en un \centi\cubic\metre. Si en cada colisi\'on hay reacci\'on, entonces esto ser\'{\i}a igual a la velocidad de consumo de A o de B:
+
+\noindent donde $\sigma_A$ y $\sigma_B$  son los di\'ametros moleculares, $m_A$ y $m_B$ las masa moleculares, y $n_A$ y $n_B$ el n\'umero de mol\'eculas de A y B en un \centi\cubic\metre. Si en cada colisi\'on hay reacci\'on, entonces esto ser\'{\i}a igual a la velocidad de consumo de A o de B:
 \begin{equation}
  -\frac{\mathrm{d}n_A}{\mathrm{d}t}=-\frac{\mathrm{d}n_B}{\mathrm{d}t}=\left(\frac{ \sigma_A+ \sigma_B }{ 2 }\right)^2 \sqrt{\frac{8 \pi(m_A+m_B)\textbf{k}T }{m_Am_B}}n_An_B 
 \end{equation}
 
 
-Sin embargo, toda colisi\'on no conduce a una reacci\'on entre A y B, s\'olo aquellas donde la energ\'{\i}a de las mol\'eculas excede el valor de E* . La fracci\'on de colisiones en donde esto ocurre es proporcional a \( \exp^{-(E/RT)} \), as\'{\i}  la velocidad de reacci\'on es
+Sin embargo, toda colisi\'on no conduce a una reacci\'on entre A y B, s\'olo aquellas donde la energ\'{\i}a de las mol\'eculas excede el valor de E* . La fracci\'on de colisiones en donde esto ocurre es proporcional a \( \exp^{-(E/RT)} \), as\'{\i}  la velocidad de reacci\'on es:
 \begin{equation}
  -\frac{\mathrm{d}n_A}{\mathrm{d}t}=\left(\frac{ \sigma_A+ \sigma_B }{ 2 }\right)^2 \sqrt{\frac{8 \pi(m_A+m_B)\textbf{k}T }{m_Am_B}} \exp^{-(E/RT)} n_An_B 
 \end{equation}
-La ecuaci\'on emp\'{\i}rica para la velocidad de la reacci\'on elemental es \( -\mathrm{d}n_a/\mathrm{d}t=kn_An_B \), as\'{\i} se obtiene la constante de velocidad
 
-\begin{eqnarray}
- k&=&\left(\frac{ \sigma_A+ \sigma_B }{ 2 }\right)^2 \sqrt{\frac{8 \pi(m_A+m_B)\textbf{k}T }{m_Am_B}} \exp^{(-\frac{E}{RT})} \\
- k&=&Z'e^{-E/RT}
-\end{eqnarray}
+La ecuaci\'on emp\'{\i}rica para la velocidad de la reacci\'on elemental es \( -\mathrm{d}n_a/\mathrm{d}t=kn_An_B \), as\'{\i} se obtiene la constante de velocidad:
 
-donde \( Z'=Z_{AB}/n_An_B \)
+\begin{align}
+ k&=\left(\frac{ \sigma_A+ \sigma_B }{ 2 }\right)^2 \sqrt{\frac{8 \pi(m_A+m_B)\textbf{k}T }{m_Am_B}} \exp^{(-\frac{E}{RT})} \\
+ k&=Z'e^{-E/RT}
+\end{align}
+
+\noindent donde \( Z'=Z_{AB}/n_An_B \)
 
 La ecuaci\'on de Arrhenius \index{Arrhenius} tiene la misma forma de la ecuaci\'on anterior, por lo tanto la teor\'{\i}a de las colisiones predice para el factor de frecuencia 
 
@@ -239,7 +241,7 @@ simult\'aneamente.
 
 \begin{example}
 Un ejemplo es la interconversi\'on entre el di\'oxido de nitr\'ogeno (NO$_2$) y el tetr\'oxido de nitr\'ogeno (N$_2$O$_4$) es una evidencia visible de la reversibilidad de una reacci\'on. El \ce{NO_2} es un gas caf\'e rojizo que cambia, al enfriarse, a \ce{N2O4}, l\'{\i}quido amarillo que hierve a 21.2 $^\circ$C. La reacci\'on es reversible al
-calentar el \ce{N2O4}.
+calentar el \ce{N2O4}:
 
 $$\ce{2NO2_{(g)} ->[\text{Enfriamiento}] N2O4_{(l)}}$$
 
@@ -268,9 +270,10 @@ Donde $K_{eq}$ es la constante a determinada temperatura, y su nombre es \textbf
 
 Escribir las constantes de equilibrio para:
 
-\hskip.9in a) \ce{ 3 H2_{(g)} + N2_{(g)} <=>  2NH3_{(g)}}
-
-\hskip.9in b) \ce{CO_{(g)} + 2H2_{(g)} <=>  CH3OH_{(g)}}
+\begin{itemize}
+\item[a)] \ce{ 3 H2_{(g)} + N2_{(g)} <=>  2NH3_{(g)}}
+\item[b)] \ce{CO_{(g)} + 2H2_{(g)} <=>  CH3OH_{(g)}}
+\end{itemize}
 
 \begin{description}
 \item[(a)]El coeficiente del \'unico producto, \ce{NH3_{(g)}}, es 2. Por lo tanto, el numerador de la constante de equilibrio ser\'a $[\ce{NH3}]^2$. Se encuentran presentes dos reactivos, \ce{H2}, con un coeficiente de 3, y \ce{N2}, con un coeficiente de 1. Por lo tanto, el denominador ser\'a   $[\ce{H2}]^3[\ce{N2}]$.  Obteni\'endose la siguiente expresi\'on:
@@ -278,7 +281,7 @@ Escribir las constantes de equilibrio para:
 $$K_{eq} = \frac{[\ce{NH3}]^2} {[\ce{H2}]^3[\ce{N2}]}$$
 
 \item[(b)] En este caso la ecuaci\'on, tiene en el numerador  [ \ce{CH3OH}] y en el denominador $[\ce{CO}][\ce{H2}]^2$. La
-expresi\'on de la constante de equilibrio es
+expresi\'on de la constante de equilibrio es:
 
 $$K_{eq} = \frac{[\ce{CH3OH}]} {[\ce{CO}][\ce{H2}]^2}$$
 \end{description}
@@ -465,16 +468,18 @@ La acidez de las soluciones que intervienen en una reacci\'on qu\'{\i}mica a men
 \begin{equation}
 pH = \log \frac{1}{[H^+]}
 \end{equation}
-o bien,
+
+\noindent o bien,
 \begin{equation}
  pH = -\log [H^+]
 \label{ph:1}
 \end{equation}
- siendo  [H$^+$] igual a la concentraci\'on de iones  H o  H$_3$O$^+$ en moles
+
+\noindent siendo  [H$^+$] igual a la concentraci\'on de iones  H o  H$_3$O$^+$ en moles
 por litro. La escala misma se basa en la concentraci\'on de iones H$^+$
 en agua a 25$^\circ$C. A esta temperatura, el agua tiene una
 concentraci\'on de H$^+$ igual a $1\times10^{-7}$ mol/L y se calcula de
-modo que se obtiene un $p$H de 7.
+modo que se obtiene un $p$H de 7:
 $$
 pH = \log \frac{1}{[H^+]}=\log \frac{1}{1\times 10^{-7}}=\log 1\times
 10^7 = 7
@@ -505,13 +510,13 @@ La constante de ionizaci\'on del agua a 25$^\circ$ es:
   K_w = K_{eq} [\ce{H2O}]
 \end{equation}
 
-entonces:
+\noindent entonces:
 
 \begin{equation}
  K_w = [\ce{H3O^+}][\ce{OH^-}]
 \end{equation}
 
-y $ K_w = 1\times 10^{-14}$. Tenemos que  $pK_w = p[\ce{H}]  + p[\ce{OH}] $  lo que representa que  $14 = p$H$ + p$OH.
+\noindent y $ K_w = 1\times 10^{-14}$. Tenemos que  $pK_w = p[\ce{H}]  + p[\ce{OH}] $  lo que representa que  $14 = p$H$ + p$OH.
 \end{example}
 
 En el \textbf{Cuadro~\ref{ph-poh}} se muestra la relaci\'on entre el $pH$ y el $pOH$ para diferentes substancias.\index{poh@$pOH$}\index{acidez!poh@$pOH$}
@@ -597,7 +602,7 @@ siguientes preguntas:
 \exer Escriba la $K_{eq}$ para la siguiente reacci\'on: 
  \ce{H2 + I2 -> 2HI}\\
 \exer Si un sistema en equilibrio sufre una alteraci\'on el  sistema responder\'a de tal forma que compense dicha alteraci\'on es el principio de:\hrulefill
-\exer Un \'acido es un donador de :\hrulefill
+\exer Un \'acido es un donador de:\hrulefill
 \exer En la siguiente reacci\'on se\~nalar qu\'e compuestos se comportan como \'acido y cu\'ales como base \ce{HCl +H2O -> H3O+ + Cl-}
 \exer Un compuesto que puede reaccionar tanto como \'acido o como base se le conoce como:\hrulefill 
 \exer ?`Qu\'e representa la $p$ en el t\'ermino de $pH$:\hrulefill

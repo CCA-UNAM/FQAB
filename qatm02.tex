@@ -6,7 +6,7 @@
 \index{troposfera!quimica@qu\'{\i}mica}
 La troposfera, la capa m\'as baja de la atm\'osfera terrestre, es el escenario donde ocurren la mayor\'{\i}a de los procesos qu\'{\i}micos que afectan la calidad del aire y el clima. La interacci\'on entre especies qu\'{\i}micas, radiaci\'on solar y condiciones meteorol\'ogicas determina la formaci\'on, transformaci\'on y eliminaci\'on de numerosos compuestos en esta regi\'on.  
 
-Uno de los procesos fundamentales en la troposfera es la oxidaci\'on de contaminantes primarios, como el mon\'oxido de carbono (\ce{CO}), los compuestos org\'anicos vol\'atiles (COVs) y los \'oxidos de nitr\'ogeno (\ce{NO_x}), mediante especies altamente reactivas como el radical hidroxilo (\ce{OH}). Este radical juega un papel central en la qu\'{\i}mica atmosf\'erica al iniciar la degradaci\'on de muchas sustancias y facilitar la producci\'on de ozono troposf\'erico (\ce{O3}), un contaminante secundario con importantes implicaciones en la calidad del aire y la salud p\'ublica.
+Uno de los procesos fundamentales en la troposfera es la oxidaci\'on de contaminantes primarios, como el mon\'oxido de carbono (\ce{CO}), los compuestos org\'anicos vol\'atiles (COV) y los \'oxidos de nitr\'ogeno, mediante especies altamente reactivas como el radical hidroxilo (\ce{OH}). Este radical juega un papel central en la qu\'{\i}mica atmosf\'erica al iniciar la degradaci\'on de muchas sustancias y facilitar la producci\'on de ozono troposf\'erico (\ce{O3}), un contaminante secundario con importantes implicaciones en la calidad del aire y la salud p\'ublica.
 
 Este cap\'{\i}tulo explora la din\'amica de las especies oxidantes en la troposfera, con \'enfasis en la producci\'on y ciclado de radicales (\ce{HO_x}), los mecanismos de oxidaci\'on de distintos compuestos y la estimaci\'on de la presencia de \'oxidos de nitr\'ogeno. Se analizan, adem\'as, las reacciones del radical \ce{NO3} y del ozono, esenciales en la formaci\'on de contaminantes secundarios y aerosoles atmosf\'ericos.
 
@@ -22,16 +22,17 @@ Los oxidantes mas abundantes en la atm\'osfera terrestre son el ox\'{\i}geno y e
 \subsection{Radical Hidroxilo}
 \index{radical!hidroxilo}
 
-La producci\'on de OH es mediante la reacci\'on de vapor de agua con \ce{O(^1D)}
+La producci\'on de OH es mediante la reacci\'on de vapor de agua con \ce{O(^1D)}:
 
 \reaction{O3 + h$\nu$ ->[k_1] O2 + O(^1D) \label{OHR1} }
 \reaction{O(^1D) + M ->[k_2] O2 + M \label{OHR2} }
 \reaction{O(^1D) + H2O ->[k_3]  2OH  \label{OHR3} }
 
-Una expresi\'on simple entre las reacciones \ref{OHR1} y \ref{OHR3}  para la generaci\'on del OH  ($P_\mathrm{OH}$) 
+Una expresi\'on simple entre las reacciones \ref{OHR1} y \ref{OHR3}  para la generaci\'on del OH  ($P_\mathrm{OH}$):
 \begin{equation}
 P_\mathrm{OH}= 2k_3 [\ce{O(^1D)}] [\ce{H2O}] = \frac{2k_1k_3}{k_2[\mathrm{M]}+k_3[\ce{H2O}]} [\ce{O3}][\ce{H2O}] 
 \end{equation}
+
 En experimentos se ha encontrado que la reacci\'on \ref{OHR2} es mucho mas r\'apida que la \ref{OHR3} simplificando:
 
 \begin{equation}
@@ -47,7 +48,8 @@ El tiempo de vida del OH en una parcela de aire esta dado por:
 \begin{equation*}
 \tau=\frac{1}{\sum k_in_i}
 \end{equation*}
-donde $n_i$ es la densidad num\'erica de las especies $i$ que reacciona con el OH, $k_i$, es la constante de rapidez  correspondiente. Se ha identificado que el CO es el sumidero dominante del OH en la mayor\'{\i}a de la troposfera, y el \ce{CH4} es el segundo en importancia. El resultado del tiempo de vida del OH es del orden de un segundo. Debido a este tiempo de vida corto, las concentraciones del OH son muy variables.
+
+\noindent donde $n_i$ es la densidad num\'erica de las especies $i$ que reacciona con el OH, $k_i$, es la constante de rapidez  correspondiente. Se ha identificado que el CO es el sumidero dominante del OH en la mayor\'{\i}a de la troposfera, y el \ce{CH4} es el segundo en importancia. El resultado del tiempo de vida del OH es del orden de un segundo. Debido a este tiempo de vida corto, las concentraciones del OH son muy variables.
 
 La estimaci\'on del  $\overline{[\mathrm{OH}]}$ se realiz\'o mediante el uso del solvente metilcloroformo (\ce{CH3CCl3}) con base en su emisi\'on y p\'erdidas se estima que la concentraci\'on media del  $\overline{[\mathrm{OH}]}$ es de $1.2\times10^6$ mol\'eculas/\centi\cubic\metre.
 
@@ -59,10 +61,10 @@ En la Ciudad de M\'exico durante la campa\~na MCMA-2003 se midieron concentracio
 \subsubsection{Mecanismo de oxidaci\'on del CO}\label{ciclado}
 
 La oxidaci\'on del CO por OH produce un \'atomo de H, el cual reacciona r\'apidamente con el \ce{O2}:
-\begin{eqnarray}
-\ce{CO + OH & -> &CO2 + H} \label{OHR4}  \\
-\ce{H + O2  & ->[M]  & HOO^.}  \label{OHR6} 
-\end{eqnarray}
+\begin{align}
+\ce{CO + OH} &\ce{-> CO2 + H} \label{OHR4}  \\
+\ce{H + O2}  &\ce{->[M] HOO^.}  \label{OHR6} 
+\end{align}
 
 El radical resultante \ce{HO2} puede reaccionar consigo mismo para producir per\'oxido de hidr\'ogeno (\ce{H2O2}):
 
@@ -73,11 +75,11 @@ El per\'oxido de hidr\'ogeno es muy soluble en agua y se remueve de la atm\'osfe
 \reaction{ H2O2 + OH -> HO2 + H2O \label{OHR9}}
 La reacci\'on \ref{OHR8} regenera OH mientras que la \ref{OHR9} consume un OH adicional.
 
-En presencia de NO, una reacci\'on alternativa del \ce{HO2} es
+En presencia de NO, una reacci\'on alternativa del \ce{HO2} es:
 \reaction{ HOO^. + NO  -> OH + NO2 \label{OHR10}}
 la cual regenera el OH y tambi\'en produce \ce{NO2} el cual contin\'ua fotolizando:
 \reaction{ NO2 + O2  + h$\nu$ -> NO + O3 \label{OHR11} } 
-La reacci\'on\,\ref{OHR11} regenera el NO y produce una mol\'ecula de \ce{O3}, la cual se puede fotolizar en las reacciones \ref{OHR1}--\ref{OHR3} para producir dos mol\'eculas adicionales de OH. Por lo tanto, la reacci\'on \ref{OHR10} produce tres mol\'eculas de OH, incrementado el poder oxidativo de la atm\'osfera. La secuencia de reacciones \ref{OHR4} + \ref{OHR6} + \ref{OHR10} + \ref{OHR11} es un mecanismo de reacci\'on para la producci\'on de \ce{O3} en el que se cataliza la oxidaci\'on de CO con \ce{O2} por la familia del  \ce{HO_$x$} (\ce{HO_$x$= H + OH + HO2})  y por \ce{NO_$x$}.
+La reacci\'on\,\ref{OHR11} regenera el NO y produce una mol\'ecula de \ce{O3}, la cual se puede fotolizar en las reacciones \ref{OHR1}--\ref{OHR3} para producir dos mol\'eculas adicionales de OH. Por lo tanto, la reacci\'on \ref{OHR10} produce tres mol\'eculas de OH, incrementado el poder oxidativo de la atm\'osfera. La secuencia de reacciones \ref{OHR4} + \ref{OHR6} + \ref{OHR10} + \ref{OHR11} es un mecanismo de reacci\'on para la producci\'on de \ce{O3} en el que se cataliza la oxidaci\'on de CO con \ce{O2} por la familia del  \ce{HO_$x$} (\ce{HO_$x$= H + OH + HO2})  y por \ce{NO_x}.
 
 El resultado neto de la reacci\'on es:
 \reaction*{CO + 2O2 -> CO2 + O3}
@@ -89,11 +91,11 @@ El resultado neto de la reacci\'on es:
 \end{center}
 \end{figure}
 
-En la \textbf{Figura~\ref{CO_ox}} se puede observar que la cadena se inicia por la fuente de \ce{HO_$x$} de la reacci\'on~\ref{OHR3}, y se termina por la p\'erdida de radicales \ce{HO_$x$} mediante \ref{OHR7}. La eficiencia de propagaci\'on del mecanismo (longitud del mecanismo) se determina por la abundancia del \ce{NO_$x$}.
+En la \textbf{Figura~\ref{CO_ox}} se puede observar que la cadena se inicia por la fuente de \ce{HO_$x$} de la reacci\'on~\ref{OHR3}, y se termina por la p\'erdida de radicales \ce{HO_$x$} mediante \ref{OHR7}. La eficiencia de propagaci\'on del mecanismo (longitud del mecanismo) se determina por la abundancia del \ce{NO_x}.
 
-Es notable observar que el \ce{HO_$x$} y el \ce{NO_$x$} catalizan la producci\'on de \ce{O3} en la troposfera y la destrucci\'on de \ce{O3} en la estratosfera. La principal diferencia entre la troposfera y la estratosfera es que concentraciones de \ce{O3} y O son mucho menores en la troposfera.
+Es notable observar que el \ce{HO_$x$} y el \ce{NO_x} catalizan la producci\'on de \ce{O3} en la troposfera y la destrucci\'on de \ce{O3} en la estratosfera. La principal diferencia entre la troposfera y la estratosfera es que concentraciones de \ce{O3} y O son mucho menores en la troposfera.
 
-\subsubsection{Mecanismo de oxidaci\'on del metano (\ce{CH4})}
+\subsubsection{Mecanismo de oxidaci\'on del metano}
 
 El mecanismo de oxidaci\'on del metano involucra mas pasos que la oxidaci\'on del CO pero sigue el mismo esquema. El radical metilo (\ce{CH3}) se producido por la oxidaci\'on inicial r\'apidamente adiciona \ce{O2}:
 \reaction{ CH4 + OH -> CH3 + H2O \label{OHR5} }
@@ -123,28 +125,28 @@ El CO se oxida a \ce{CO2} mediante el mecanismo descrito anteriormente (Reacci\'
 
 En esta secuencia general de reacciones el \'atomo de \ce{C^{-IV}} en el \ce{CH4} (el menor estado de oxidaci\'on del carbono) se oxida sucesivamente de \ce{C^{-II}} en \ce{CH3OOH}, \ce{C^{0}} en \ce{CH2O}, \ce{C^{+II}} en CO y \ce{C^{+IV}} en \ce{CO2}  (el mayor estado de oxidaci\'on del carbono). La producci\'on de ozono se da por la fot\'olisis del \ce{NO2} seguido de las reacciones peroxi + NO: \ref{OHR10} y \ref{OHR18}, donde los radicales peroxi se generan por reacciones \ref{OHR5} + \ref{OHR16} , \ref{OHR20}, \ref{OHR22}, \ref{OHR24}, \ref{OHR25} y \ref{OHR4} + \ref{OHR6}.
 \begin{description}
-\item[Atm\'osfera con alta concentraci\'on de \ce{NO_$x$}]
-En un r\'egimen de alto NOx se llega a la reacci\'on neta de conversi\'on del \ce{CH4} a \ce{CO2}:
+\item[Atm\'osfera con alta concentraci\'on de \ce{NO_x}]
+En un r\'egimen de alto \ce{NO_x} se llega a la reacci\'on neta de conversi\'on del \ce{CH4} a \ce{CO2}:
 \reaction*{CH4 + 10O2 -> CO2 + H2O + 5O3 + 2OH }
 dando una producci\'on total de cinco mol\'eculas de \ce{O3} y dos mol\'eculas de OH por cada mol\'ecula de \ce{CH4} oxidada.
-\item[Atm\'osfera con baja concentraci\'on de \ce{NO_$x$}]
-En una atm\'osfera desprovista de \ce{NO_$x$} el mecanismo nos lleva a la reacci\'on neta:
+\item[Atm\'osfera con baja concentraci\'on de \ce{NO_x}]
+En una atm\'osfera desprovista de \ce{NO_x} el mecanismo nos lleva a la reacci\'on neta:
 \reaction*{CH4 + 3OH + 2O2 -> CO2 + 3H2O + HO2 }
-as\'{\i} el \ce{O3} no se produce y dos mol\'eculas de OH se consumen. Este resultado enfatiza de nuevo el papel cr\'{\i}tico del \ce{NO_$x$} para mantener las concentraciones de \ce{O3}  y OH en la troposfera.
+as\'{\i} el \ce{O3} no se produce y dos mol\'eculas de OH se consumen. Este resultado enfatiza de nuevo el papel cr\'{\i}tico del \ce{NO_x} para mantener las concentraciones de \ce{O3}  y OH en la troposfera.
 
-La oxidaci\'on de hidrocarburos mayores sigue el mismo tipo de mecanismo como el \ce{CH4}. Esos hidrocarburos posee fuentes similares a las del metano y son por lo tanto menos importantes que el \ce{CH4} en la qu\'{\i}mica troposf\'erica global. Sin  embargo estos son cr\'{\i}ticos en la producci\'on r\'apida de \ce{O3}  en regiones contaminadas y tiene un rol importante en el transporte a larga distancia del \ce{NO_$x$}.
+La oxidaci\'on de hidrocarburos mayores sigue el mismo tipo de mecanismo como el \ce{CH4}. Esos hidrocarburos posee fuentes similares a las del metano y son por lo tanto menos importantes que el \ce{CH4} en la qu\'{\i}mica troposf\'erica global. Sin  embargo estos son cr\'{\i}ticos en la producci\'on r\'apida de \ce{O3}  en regiones contaminadas y tiene un rol importante en el transporte a larga distancia del \ce{NO_x}.
 \end{description}
 
 \subsection{Estimaci\'on global de los \'oxidos de nitr\'ogeno }
 \index{nitrogeno@nitr\'ogeno!oxidos@\'oxidos}
 
-De las fuentes de \ce{NO_$x$} en las condiciones actuales la combusti\'on de combustibles f\'osiles representa la mitad las fuentes globales. La quema de biomasa, de la agricultura y deforestaci\'on tropical, representa un 25\%. Parte de la fuente de combusti\'on es debido a la oxidaci\'on de nitr\'ogeno presente en el combustible. Una fuente adicional en la combusti\'on de motores es la descomposici\'on t\'ermica del aire alimentado a la c\'amara de combusti\'on. En altas temperaturas de combusti\'on ($\sim 2000\kelvin$), el ox\'{\i}geno se termoliza y reacciona subsecuentemente la reacci\'on del O con \ce{N2} para producir NO:
+De las fuentes de \ce{NO_x} en las condiciones actuales la combusti\'on de combustibles f\'osiles representa la mitad las fuentes globales. La quema de biomasa, de la agricultura y deforestaci\'on tropical, representa un 25\%. Parte de la fuente de combusti\'on es debido a la oxidaci\'on de nitr\'ogeno presente en el combustible. Una fuente adicional en la combusti\'on de motores es la descomposici\'on t\'ermica del aire alimentado a la c\'amara de combusti\'on. En altas temperaturas de combusti\'on ($\sim 2000\kelvin$), el ox\'{\i}geno se termoliza y reacciona subsecuentemente la reacci\'on del O con \ce{N2} para producir NO:
 \reaction{ O2  <=>[][\triangle] O^. + O^. \label{OHR27}}
 \reaction{ N2 + O^. <=> NO + N^. \label{OHR28}}
 \reaction{ N^.  + O2 <=>  NO + O^. \label{OHR29}}
-El equilibrio de \ref{OHR27} a \ref{OHR29} se desplaza a la derecha a altas temperaturas, promoviendo la formaci\'on de NO. El mismo mecanismo t\'ermico tambi\'en conduce a la emisi\'on de NO por rayos, ya que el aire dentro del canal del rayo se calienta a temperaturas extremadamente altas. Otras fuentes menores de \ce{NO_$x$}, \textbf{Cuadro~\ref{noxt}} , incluyen la nitrificaci\'on y desnitrificaci\'on bacteriana del suelo, la oxidaci\'on del  \ce{NH3} emitido por la biosfera, del transporte de la estratosfera del \ce{NO_$y$}  producido por la oxidaci\'on del \ce{N2O}  por el \ce{O(^1D)}. La oxidaci\'on del \ce{N2O}  no toma lugar en la troposfera debido a que la concentraci\'on del \ce{O(^1D)} es muy baja.
+El equilibrio de \ref{OHR27} a \ref{OHR29} se desplaza a la derecha a altas temperaturas, promoviendo la formaci\'on de NO. El mismo mecanismo t\'ermico tambi\'en conduce a la emisi\'on de NO por rayos, ya que el aire dentro del canal del rayo se calienta a temperaturas extremadamente altas. Otras fuentes menores de \ce{NO_x}, \textbf{Cuadro~\ref{noxt}} , incluyen la nitrificaci\'on y desnitrificaci\'on bacteriana del suelo, la oxidaci\'on del  \ce{NH3} emitido por la biosfera, del transporte de la estratosfera del \ce{NO_$y$}  producido por la oxidaci\'on del \ce{N2O}  por el \ce{O(^1D)}. La oxidaci\'on del \ce{N2O}  no toma lugar en la troposfera debido a que la concentraci\'on del \ce{O(^1D)} es muy baja.
 \begin{table}[htp]
-\caption{Emisiones estimadas de \ce{NO_$x$} troposf\'erico}
+\caption{Emisiones estimadas de \ce{NO_x} troposf\'erico}
 \begin{center}
 \begin{tabular}{|l|c|}\hline
 Fuente & \tera\gram/a\~no \\\hline
@@ -159,30 +161,30 @@ Transporte de la estratosfera&	0.1 \\\hline
 \end{center}
 \label{noxt}
 \end{table}%
-A pesar de que el \ce{NO_$x$} se emite principalmente como NO, el ciclado entre NO y \ce{NO2} toma lugar en la troposfera en escala de tiempo de un minuto durante el d\'{\i}a por \ref{R10} y \ref{R11} y mediante el ciclo nulo\index{ciclo nulo}:
+A pesar de que el \ce{NO_x} se emite principalmente como NO, el ciclado entre NO y \ce{NO2} toma lugar en la troposfera en escala de tiempo de un minuto durante el d\'{\i}a por \ref{R10} y \ref{R11} y mediante el ciclo nulo\index{ciclo nulo}:
 \reaction{ NO + O3 -> NO2 + O2 \label{NOR14}}
 \reaction{ NO2 + h$\nu$ ->[O2] NO + O3 \label{NOR11}}
 
-Debido a este ciclado r\'apido, es mas apropiado considerar la cantidad de la familia \ce{NO_$x$}  en su conjunto, como en la estratosfera. Por la noche, el \ce{NO_$x$}  se presenta exclusivamente como \ce{NO2} como resultado de \ref{NOR14}.
+Debido a este ciclado r\'apido, es mas apropiado considerar la cantidad de la familia \ce{NO_x}  en su conjunto, como en la estratosfera. Por la noche, el \ce{NO_x}  se presenta exclusivamente como \ce{NO2} como resultado de \ref{NOR14}.
 
-La actividad humana claramente es la mayor fuente de \ce{NO_$x$} en la troposfera. pero  pero cuantificar el alcance global de la influencia humana sobre las concentraciones de \ce{NO_$x$} es dif\'{\i}cil porque la vida \'util de los \ce{NO_$x$} es muy corta. El sumidero principal del \ce{NO_$x$} es la oxidaci\'on a \ce{HNO3}\index{no3@\ce{NO3}}, como en la estratosfera; en el d\'{\i}a 
+La actividad humana claramente es la mayor fuente de \ce{NO_x} en la troposfera. pero  pero cuantificar el alcance global de la influencia humana sobre las concentraciones de \ce{NO_x} es dif\'{\i}cil porque la vida \'util de los \ce{NO_x} es muy corta. El sumidero principal del \ce{NO_x} es la oxidaci\'on a \ce{HNO3}\index{no3@\ce{NO3}}, como en la estratosfera; en el d\'{\i}a 
 \reaction{ NO2 + OH ->[M] HNO3 + O2 \label{NOR30}}
 y durante la noche,
 \reaction{ NO2 + O3 -> NO3 + O2    \label{NOR31}}
 \reaction{ NO3 + NO2  ->[M] N2O5  \label{NOR32}}
 \reaction{ N2O5 + H2O  -> 2HNO3  \label{NOR33}}
 
-El tiempo de vida resultante del \ce{NO_$x$} es aproximadamente un d\'{\i}a. En la estratosfera, observamos que el \ce{HNO3} se recicla hacia el \ce{NO_$x$} por la fot\'olisis y reacci\'on con el OH en una escala de tiempo de unas semanas. En la troposfera, sin embargo, el \ce{HNO3} es removido por la precipitaci\'on{on debido a su alta solubilidad en agua. El tiempo de vida de especies solubles en agua contra la deposici\'on es t\'{\i}picamente de pocos d\'{\i}as en la troposfera baja y de pocas semanas en la troposfera superior. Se concluye que el \ce{HNO3} en la troposfera se remueve principalmente por la deposici\'on y no es un reservorio para el \ce{NO_$x$}.
+El tiempo de vida resultante del \ce{NO_x} es aproximadamente un d\'{\i}a. En la estratosfera, observamos que el \ce{HNO3} se recicla hacia el \ce{NO_x} por la fot\'olisis y reacci\'on con el OH en una escala de tiempo de unas semanas. En la troposfera, sin embargo, el \ce{HNO3} es removido por la precipitaci\'on{on debido a su alta solubilidad en agua. El tiempo de vida de especies solubles en agua contra la deposici\'on es t\'{\i}picamente de pocos d\'{\i}as en la troposfera baja y de pocas semanas en la troposfera superior. Se concluye que el \ce{HNO3} en la troposfera se remueve principalmente por la deposici\'on y no es un reservorio para el \ce{NO_x}.
 
-Se ha observado que un mecanismos m\'as eficiente para el transporte a largas distancia de \ce{NO_$x$} antropog\'enico en la troposfera global es mediante la formaci\'on de otras especies repertorio, el peroxiacetilnitrato (\ce{CH3C(O)OONO2})\index{PAN}. El prexiacetilnitrato (llamado PAN) es producido en la troposfera por la oxidaci\'on fotoqu\'{\i}mica de compuestos carbonilos en presencia de \ce{NO_$x$}. Esos carbonilos son producidos por la oxidaci\'on fotoqu\'{\i}mica de hidrocarburos emitidos por una variedad de fuentes biog\'enicas y antropog\'enicas. En el caso simple de acetaldehido (\ce{CH3CHO}), en la formaci\'on de PAN se da de la siguiente forma:
+Se ha observado que un mecanismos m\'as eficiente para el transporte a largas distancia de \ce{NO_x} antropog\'enico en la troposfera global es mediante la formaci\'on de otras especies repertorio, el peroxiacetilnitrato (\ce{CH3C(O)OONO2})\index{PAN}. El prexiacetilnitrato (llamado PAN) es producido en la troposfera por la oxidaci\'on fotoqu\'{\i}mica de compuestos carbonilos en presencia de \ce{NO_x}. Esos carbonilos son producidos por la oxidaci\'on fotoqu\'{\i}mica de hidrocarburos emitidos por una variedad de fuentes biog\'enicas y antropog\'enicas. En el caso simple de acetaldehido (\ce{CH3CHO}), en la formaci\'on de PAN se da de la siguiente forma:
 
 \reaction{ CH3CHO + OH  -> CH3CO  + H2O \label{NOR34}}
 \reaction{ CH3CO + O2  ->[M] CH3C(O)OO^.   \label{NOR35}}
 \reaction{ CH3C(O)OO^.  + NO2  ->[M] PAN   \label{NOR36}}
 
-La formaci\'on de PAN es generalmente menos importante como sumidero para \ce{NO_$x$}  que la formaci\'on de \ce{HNO3}. Sin embargo, en contraste con el \ce{HNO3}, PAN es poco soluble en agua y no se remueve por depositaci\'on. Su principal p\'erdida es por la descomposici\'on t\'ermica, regenerando \ce{NO_$x$} :
+La formaci\'on de PAN es generalmente menos importante como sumidero para \ce{NO_x}  que la formaci\'on de \ce{HNO3}. Sin embargo, en contraste con el \ce{HNO3}, PAN es poco soluble en agua y no se remueve por depositaci\'on. Su principal p\'erdida es por la descomposici\'on t\'ermica, regenerando \ce{NO_x}:
 \reaction{ PAN ->[][\triangle]  CH3C(O)OO^.  + NO2 \label{NOR37}}
-El tiempo de vida del PAN (reacci\'on~\ref{NOR37}) es de s\'olo una hora a $295\kelvin$ pero de varios meses a $250\kelvin$; notar la fuerte dependencia a la temperatura. En la baja troposfera, \ce{NO_$x$}  y PAN se encuentran t\'{\i}picamente cerca del equilibrio qu\'{\i}mico. En la troposfera media y superior, sin embargo, el PAN puede transportarse sobre largas distancias y descomponerse liberando \ce{NO_$x$}  lejos de su fuente.
+El tiempo de vida del PAN (reacci\'on~\ref{NOR37}) es de s\'olo una hora a $295\kelvin$ pero de varios meses a $250\kelvin$; notar la fuerte dependencia a la temperatura. En la baja troposfera, \ce{NO_x}  y PAN se encuentran t\'{\i}picamente cerca del equilibrio qu\'{\i}mico. En la troposfera media y superior, sin embargo, el PAN puede transportarse sobre largas distancias y descomponerse liberando \ce{NO_x}  lejos de su fuente.
 \begin{figure}[htbp]
 \begin{center}
 \includegraphics[width=0.85\textwidth]{PAN.png}
@@ -200,7 +202,7 @@ La reacci\'on del \ce{NO3}  y NO es una transferencia simple de un \'atomo de ox
 \reaction{ NO3 + NO  -> 2NO2  \label{NOR38}}
 Esta reacci\'on es r\'apida.
 \item[\ce{NO3 + NO2 + M} ] 
-La reacci\'on  (\ref{NOR32}) de los radicales \ce{NO3}  y \ce{NO2}  en la atm\'osfera contaminada durante la noche elimina el \ce{NO3}  para formar \ce{N2O5}, que se transforma en \'acido n\'{\i}trico, \ce{HONO2}, al reaccionar con \ce{H2O}. Por lo tanto, esta reacci\'on es importante como un proceso que elimina \ce{NO_$x$}  del sistema de reacci\'on en cadena y forma un reservorio \ce{HONO2} junto con la reacci\'on diurna de \ce{OH + NO2 + M}
+La reacci\'on  (\ref{NOR32}) de los radicales \ce{NO3}  y \ce{NO2}  en la atm\'osfera contaminada durante la noche elimina el \ce{NO3}  para formar \ce{N2O5}, que se transforma en \'acido n\'{\i}trico, \ce{HONO2}, al reaccionar con \ce{H2O}. Por lo tanto, esta reacci\'on es importante como un proceso que elimina \ce{NO_x}  del sistema de reacci\'on en cadena y forma un reservorio \ce{HONO2} junto con la reacci\'on diurna de \ce{OH + NO2 + M}
 
 La vida atmosf\'erica del \ce{N2O5}  a temperatura ambiente y presi\'on atmosf\'erica es de aproximadamente 10\second, y durante esta vida, el \ce{N2O5} se convierte en \ce{HONO2} mediante una reacci\'on homog\'enea con la mol\'ecula de  \ce{H2O}, o heterog\'enea con aerosoles (como en reacci\'on~\ref{NOR33}).
 \item[\ce{NO3   +  C2H4} ] 
@@ -232,28 +234,28 @@ El \ce{NO3} reacciona con aldeh\'{\i}dos distintos de los alquenos entre los com
 Las reacciones del \ce{NO3} y los aldeh\'{\i}dos son la abstracci\'on del \'atomo de H del grupo aldeh\'{\i}do. En el caso de HCHO y \ce{CH3CHO}, las reacciones proceden como,
 \reaction*{NO3 + HCHO -> HONO2 + HCO^.}
 \reaction*{NO3 + CH3CHO -> HONO2 + HC3CO^.}
-para producir radicales formilo\index{radical!formilo} y acetilo\index{radical!acetilo}, HCO y \ce{CH3CO}, respectivamente, a partir de los cuales se generan radicales peroxi, \ce{HO2} y \ce{CH3C(O)OO^.} al reaccionar  con el \ce{O2}.
+para producir radicales formilo\index{radical!formilo} y acetilo\index{radical!acetilo}, HCO y \ce{CH3CO}, respectivamente, a partir de los cuales se generan radicales peroxi, \ce{HO2} y \ce{CH3C(O)OO^.} al reaccionar  con el \ce{O2}:
 \reaction*{HCO^. + O2 -> HO2  +  CO}
 \reaction*{HC3CO^. + O2 ->[M]  CH3C(O)OO^.}
 \end{description}
 
 \subsection{Reacciones del ozono}
 \index{ozono!reacciones troposfericas}
-Aunque el ozono (\ce{O3}) es una especie reactiva entre las mol\'eculas estables de la atm\'osfera, las mol\'eculas asociadas a una reacci\'on homog\'enea en fase gaseosa no son tantas. Las reacciones atmosf\'ericas importantes son reacciones con \'atomos de hal\'ogeno en la estratosfera, NO, \ce{NO2}, OH y \ce{HO2} tanto en la troposfera como en la estratosfera, y alquenos (olefinas), dienos (diolefinas), e hidrocarburos c\'{\i}clicos biog\'enicos, etc. en la troposfera. Entre ellas, las reacciones con NO, \ce{NO2} y \ce{C2H4} como alqueno t\'{\i}pico se describen en detalle.
+Aunque el ozono es una especie reactiva entre las mol\'eculas estables de la atm\'osfera, las mol\'eculas asociadas a una reacci\'on homog\'enea en fase gaseosa no son tantas. Las reacciones atmosf\'ericas importantes son reacciones con \'atomos de hal\'ogeno en la estratosfera, NO, \ce{NO2}, OH y \ce{HO2} tanto en la troposfera como en la estratosfera, y alquenos (olefinas), dienos (diolefinas), e hidrocarburos c\'{\i}clicos biog\'enicos, etc. en la troposfera. Entre ellas, las reacciones con NO, \ce{NO2} y \ce{C2H4} como alqueno t\'{\i}pico se describen en detalle.
 
 \begin{description}
 \item[ \ce{O3 + NO}]
-La reacci\'on del \ce{O3} y el NO en la troposfera disipa el \ce{O3} temporalmente y se conoce como``reacci\'on de titulaci\'on'',\index{ozono!titulacion@titulaci\'on} que es importante en fuentes cercanas de \ce{NO_$x$} y en el aire urbano. En la estratosfera, es importante como reacci\'on que constituye  el ciclo de \ce{NO_$x$} para provocar la destrucci\'on neta de \ce{O3}.
+La reacci\'on del \ce{O3} y el NO en la troposfera disipa el \ce{O3} temporalmente y se conoce como``reacci\'on de titulaci\'on'',\index{ozono!titulacion@titulaci\'on} que es importante en fuentes cercanas de \ce{NO_x} y en el aire urbano. En la estratosfera, es importante como reacci\'on que constituye  el ciclo de \ce{NO_x} para provocar la destrucci\'on neta de \ce{O3}.
 
 La reacci\'on del \ce{O3} y el NO se puede escribir como,
-\reaction*{O3 + NO -> NO2 + O2}
+\reaction{O3 + NO -> NO2 + O2}
 \item[ \ce{O3 + NO2}]
-La reacci\'on de \ce{O3} y \ce{NO2} es importante como reacci\'on de formaci\'on de radicales \ce{NO3} en la qu\'{\i}mica troposf\'erica. Las reacciones del \ce{NO3} con otras especies atmosf\'ericas se describe en otra secci\'on.
-\reaction*{O3 + NO2 -> NO3 + O2}
+La reacci\'on de \ce{O3} y \ce{NO2} es importante como reacci\'on de formaci\'on de radicales \ce{NO3} en la qu\'{\i}mica troposf\'erica. Las reacciones del \ce{NO3} con otras especies atmosf\'ericas se describe en otra secci\'on:
+\reaction{O3 + NO2 -> NO3 + O2}
 
 \item[ \ce{O3 + C2H4}]
-Las reacciones importantes del  \ce{O3} en la atm\'osfera contaminada son aquellas con compuestos org\'anicos con dobles enlaces como alquenos, dienos, terpenos, etc. Aqu\'{\i} se describen las reacciones elementales m\'as fundamentales con el etileno (\ce{C2H4}).
-\reaction*{O3 + C2H4 -> productos}
+Las reacciones importantes del  \ce{O3} en la atm\'osfera contaminada son aquellas con compuestos org\'anicos con dobles enlaces como alquenos, dienos, terpenos, etc. Aqu\'{\i} se describen las reacciones elementales m\'as fundamentales con el etileno (\ce{C2H4}):
+\reaction{O3 + C2H4 -> productos}
 La energ\'{\i}a de activaci\'on del \ce{O3} y la reacci\'on del alqueno disminuye con el aumento del n\'umero de \'atomos de carbono y las constantes de velocidad de reacci\'on aumentan r\'apidamente. Por ejemplo, la energ\'{\i}a de activaci\'on para la reacci\'on con propileno (\ce{C3H6}) y $\alpha$-pineno (\ce{C10H16}) disminuye a $15.6$ y $4.8\kilo\joulepermolenp$, y las constantes de velocidad son $1.0\times10^{17}$ y $9.0\times10^{17}\centi\cubic\metre$ mol\'ecula$^{-1}$, respectivamente, que son de uno a dos \'ordenes de magnitud m\'as grandes que los del etileno.
 
 Se sabe que la reacci\'on inicial del \ce{O3} y los alquenos es la formaci\'on de compuestos carbon\'{\i}licos y \'oxido de carbonilo a trav\'es del ozonuro primario formado por la adici\'on c\'{\i}clica de \ce{O3} al doble enlace. En el caso del etileno, la f\'ormula de reacci\'on se puede representar como se muestra en la \textbf{Figura~\ref{ozonido}}:
@@ -322,24 +324,25 @@ Se sabe que el \ce{CH2OO} producido en la reacci\'on  est\'a excitado por vibrac
 
 \section{Oxidaci\'on de Compuestos Org\'anicos}
 \index{COV!oxidacion@oxidaci\'on}
-A medida que las actividades humanas contin\'uan influyendo en la atm\'osfera, se observa un aumento en las concentraciones de sustancias de origen humano, como los \'oxidos de nitr\'ogeno (\ce{NO_$x$} , que incluye NO y \ce{NO2} ) y los compuestos org\'anicos vol\'atiles (COV), superando ciertos umbrales cr\'{\i}ticos. Esta alteraci\'on conduce a una qu\'{\i}mica troposf\'erica que se encuentra m\'as all\'a de los l\'{\i}mites de la atm\'osfera natural. Se manifiestan reacciones qu\'{\i}micas caracterizadas como ``reacciones del esmog''. En este contexto, se exploran los mecanismos de oxidaci\'on que involucran la interacci\'on de \ce{NO_$x$}  y COV, directamente vinculados a la cadena de reacci\'on del radical hidroxilo (OH).
+A medida que las actividades humanas contin\'uan influyendo en la atm\'osfera, se observa un aumento en las concentraciones de sustancias de origen humano, como los \'oxidos de nitr\'ogeno (\ce{NO_x} , que incluye NO y \ce{NO2} ) y los compuestos org\'anicos vol\'atiles, superando ciertos umbrales cr\'{\i}ticos. Esta alteraci\'on conduce a una qu\'{\i}mica troposf\'erica que se encuentra m\'as all\'a de los l\'{\i}mites de la atm\'osfera natural. Se manifiestan reacciones qu\'{\i}micas caracterizadas como ``reacciones del esmog''. En este contexto, se exploran los mecanismos de oxidaci\'on que involucran la interacci\'on de \ce{NO_x}  y COV, directamente vinculados a la cadena de reacci\'on del radical hidroxilo (OH).
 
 \subsection{Reacciones en la troposfera}
-Los procesos de reacci\'on de oxidaci\'on de COV en presencia de \ce{NO_$x$}  son diferentes para alcanos (hidrocarburos saturados), alquenos (hidrocarburos insaturados con un doble enlace, tambi\'en llamados olefinas), alquinos (hidrocarburos insaturados con un triple enlace) e hidrocarburos arom\'aticos (hidrocarburos insaturados). con un anillo de benceno). Sin embargo, todos los NMVOC reaccionan con OH y el ciclo de la cadena \ce{HO_$x$}  se puede expresar formalmente como,
-\begin{eqnarray*}
-\ce{OH + RH + O2& -> & RO2 + productos \\
-RO2 + NO & -> & RO + NO2\\
-RO + O2 & -> & R\textrm{'}CHO(R\textrm{'}COR\textrm{''}) + HO2 \\
-HO2 + NO & -> & OH + NO2}
-\end{eqnarray*}
-tienen en com\'un la mayor\'{\i}a de los NMVOC un mecanismo de forma similar al \ce{CH4}. En cuanto a los aldeh\'{\i}dos, tambi\'en se puede aplicar casi la misma forma del mecanismo de reacci\'on en cadena. Tambi\'en son importantes las reacciones de oxidaci\'on con \ce{O3} y \ce{NO3} para los alquenos y la reacci\'on con \ce{NO3}  para los aldeh\'{\i}dos. En esta secci\'on se resumen los mecanismos de reacci\'on de oxidaci\'on de hidrocarburos y aldeh\'{\i}dos con OH, \ce{O3} y \ce{NO3}.
+Los procesos de reacci\'on de oxidaci\'on de COV en presencia de \ce{NO_x}  son diferentes para alcanos (hidrocarburos saturados), alquenos (hidrocarburos insaturados con un doble enlace, tambi\'en llamados olefinas), alquinos (hidrocarburos insaturados con un triple enlace) e hidrocarburos arom\'aticos (hidrocarburos insaturados). con un anillo de benceno). Sin embargo, todos los NMVOC reaccionan con OH y el ciclo de la cadena \ce{HO_$x$}  se puede expresar formalmente como,
+\begin{align*}
+\ce{OH + RH + O2}& \ce{-> RO2 + productos} \\
+\ce{RO2 + NO} & \ce{-> RO + NO2}\\
+\ce{RO + O2} & \ce{-> R\textrm{'}CHO(R\textrm{'}COR\textrm{''}) + HO2} \\
+\ce{HO2 + NO} & \ce{-> OH + NO2}
+\end{align*}
+
+\noindent tienen en com\'un la mayor\'{\i}a de los NMVOC un mecanismo de forma similar al \ce{CH4}. En cuanto a los aldeh\'{\i}dos, tambi\'en se puede aplicar casi la misma forma del mecanismo de reacci\'on en cadena. Tambi\'en son importantes las reacciones de oxidaci\'on con \ce{O3} y \ce{NO3} para los alquenos y la reacci\'on con \ce{NO3}  para los aldeh\'{\i}dos. En esta secci\'on se resumen los mecanismos de reacci\'on de oxidaci\'on de hidrocarburos y aldeh\'{\i}dos con OH, \ce{O3} y \ce{NO3}.
 
 \subsection{Mecanismo de oxidaci\'on de alcanos con OH}
 \index{alcanos!oxidacion@oxidaci\'on con OH}
 
 El proceso inicial de la reacci\'on del alcano con OH es la extracci\'on de hidr\'ogeno, al igual que para el \ce{CH4}, y la extracci\'on de hidr\'ogeno del \'atomo de carbono primario, secundario y terciario es posible para un alcano con n\'umero de carbonos C3.
 
-Como ejemplo de alcanos, el mecanismo de reacci\'on de oxidaci\'on del n-butano (\ce{n-C4H10}) por OH en presencia de \ce{NO_$x$}  se muestra en la \textbf{Figura~\ref{butanOH}}
+Como ejemplo de alcanos, el mecanismo de reacci\'on de oxidaci\'on del n-butano (\ce{n-C4H10}) por OH en presencia de \ce{NO_x}  se muestra en la \textbf{Figura~\ref{butanOH}}
 
 \begin{figure}[htbp]
 \begin{center}
@@ -366,15 +369,15 @@ Los radicales 2-butoxi y 1-butoxi formados en las reacciones de los radicales 2-
 
 En la \textbf{Figura~\ref{butcic}}, la v\'{\i}a (m) corresponde a este proceso, y los radicales n-butanol formados producen hidroxibutanal y nitrato de 1-hidroxibutilo siguiendo un proceso similar al de los radicales butilo mencionados anteriormente (v\'{\i}as (r) y (p). respectivamente).
 
-Adem\'as, en cuanto a los radicales alcoxi con un n\'umero de carbonos C4, se sabe que se produce el siguiente tipo de descomposici\'on unimolecular para romper el enlace C-C entre el carbono unido al grupo carboxilo y el \'atomo de carbono adyacente.
+Adem\'as, en cuanto a los radicales alcoxi con un n\'umero de carbonos C4, se sabe que se produce el siguiente tipo de descomposici\'on unimolecular para romper el enlace C-C entre el carbono unido al grupo carboxilo y el \'atomo de carbono adyacente:
 \reaction*{RCH(O)R\textrm{'} -> RCHO + R\textrm{'} }
 
-En condiciones relativamente bajas de NOx en la atm\'osfera, una parte de los radicales alquil peroxi y los radicales hidroxialquil peroxi reaccionan con HO2 para dar hidroperoxibutano (v\'{\i}as (f), (k)) e hidroxihidroperoxibutano (v\'{\i}a (q)). As\'{\i}, en las reacciones de oxidaci\'on de alcanos en la atm\'osfera, adem\'as de los aldeh\'{\i}dos, cetonas y nitratos de alquilo normales, tambi\'en podr\'{\i}an producirse hidroper\'oxidos, hidroxihidroper\'oxidos y nitrato de hidroxialquilo.
+En condiciones relativamente bajas de \ce{NO_x} en la atm\'osfera, una parte de los radicales alquil peroxi y los radicales hidroxialquil peroxi reaccionan con HO2 para dar hidroperoxibutano (v\'{\i}as (f), (k)) e hidroxihidroperoxibutano (v\'{\i}a (q)). As\'{\i}, en las reacciones de oxidaci\'on de alcanos en la atm\'osfera, adem\'as de los aldeh\'{\i}dos, cetonas y nitratos de alquilo normales, tambi\'en podr\'{\i}an producirse hidroper\'oxidos, hidroxihidroper\'oxidos y nitrato de hidroxialquilo.
 
 \subsection{Mecanismo de oxidaci\'on de alquenos con OH}
 \index{alquenos!oxidacion@oxidaci\'on con OH}
 
-Las reacciones iniciales de alquenos y OH son la adici\'on, y en su mayor\'{\i}a se encuentran en el l\'{\i}mite de alta presi\'on en condiciones atmosf\'ericas, incluido el etileno, como se vi\'o anteriormente. La reacci\'on de adici\'on forma radicales $\beta$-hidroxialquilo que tienen un grupo OH en el carbono adyacente al \'atomo de carbono con un electr\'on desapareado.
+Las reacciones iniciales de alquenos y OH son la adici\'on, y en su mayor\'{\i}a se encuentran en el l\'{\i}mite de alta presi\'on en condiciones atmosf\'ericas, incluido el etileno, como se vi\'o anteriormente. La reacci\'on de adici\'on forma radicales $\beta$-hidroxialquilo que tienen un grupo OH en el carbono adyacente al \'atomo de carbono con un electr\'on desapareado:
 \reaction*{OH + RCH\bond{=}CH2 -> RCH-CH2OH o RCH(OH)-CH2 }
 Para alquenos asim\'etricos con n\'umero de carbonos C3, existe la posibilidad de que el OH se agregue a cualquiera de los extremos del doble enlace como se muestra arriba.
 
@@ -392,7 +395,7 @@ De los radicales hidroxiperoxi, los radicales oxi (radicales hidroxibutoxi) y \c
 
 En el caso de los oxirradicales, respectivamente. En la v\'{\i}a de descomposici\'on unimolecular se forman compuestos carbon\'{\i}licos (\ce{CH3CH2CHO}, \ce{HCHO}) con menos \'atomos de carbono que un reactivo y radicales hidroxialquilo (\ce{CH2OH}, \ce{CH3CHOH}). A partir de los radicales hidroxialquilo se produce \ce{HO2} mediante la reacci\'on del \ce{O2}. A partir de la reacci\'on de abstracci\'on del \'atomo de H por el \ce{O2}, se forman radicales hidroxicetona, hidroxialdeh\'{\i}do y \ce{HO2}. A partir de los radicales \ce{HO2}, el OH se reproduce mediante la reacci\'on de \ce{HO2} y NO de modo que se completa el ciclo \ce{HO_$x$}.
 
-Los radicales hidroxialcoxi formados en la v\'{\i}a (k) pueden tener lugar por isomerizaci\'on mediante desplazamiento intramolecular del \'atomo de H a trav\'es de un anillo de seis miembros como en el caso del radical alcoxi del p\'arrafo anterior. Luego, el dihidroxialdeh\'{\i}do se forma en las v\'{\i}as (q), (r), (s) a trav\'es de radicales dihidroxilo que tienen dos grupos OH en una mol\'ecula. La formaci\'on de dihidroxil aldeh\'{\i}do se ha confirmado en experimentos de laboratorio, y el rendimiento de dihidroxil aldeh\'{\i}do (3,4-dihidroxil butanal) es de 0.04 para 1-buteno, pero llega hasta 0.6 para 1-octeno. En bajas concentraciones de \ce{NO_$x$}, una parte de los radicales hidroxiperoxi reacciona con \ce{HO2} y se sabe que produce hidroxihidroperoxibutano (v\'{\i}as (f), (m)).
+Los radicales hidroxialcoxi formados en la v\'{\i}a (k) pueden tener lugar por isomerizaci\'on mediante desplazamiento intramolecular del \'atomo de H a trav\'es de un anillo de seis miembros como en el caso del radical alcoxi del p\'arrafo anterior. Luego, el dihidroxialdeh\'{\i}do se forma en las v\'{\i}as (q), (r), (s) a trav\'es de radicales dihidroxilo que tienen dos grupos OH en una mol\'ecula. La formaci\'on de dihidroxil aldeh\'{\i}do se ha confirmado en experimentos de laboratorio, y el rendimiento de dihidroxil aldeh\'{\i}do (3,4-dihidroxil butanal) es de 0.04 para 1-buteno, pero llega hasta 0.6 para 1-octeno. En bajas concentraciones de \ce{NO_x}, una parte de los radicales hidroxiperoxi reacciona con \ce{HO2} y se sabe que produce hidroxihidroperoxibutano (v\'{\i}as (f), (m)).
 
 Por lo tanto, se cree que las reacciones de oxidaci\'on de alquenos con OH en la atm\'osfera contaminada dan como resultado varios nitratos e hidroper\'oxidos org\'anicos, como hidroxinitrato, nitrato de dihidroxilo, hidroxihidroper\'oxido e hidroper\'oxido de dihidroxilo.
 
@@ -494,10 +497,10 @@ Las reacciones de OH e hidrocarburos arom\'aticos en condiciones atmosf\'ericas 
 \end{center}
 \end{figure}
 
-Se sabe que los principales productos del radical bencilo en presencia de \ce{NO_$x$} son el benzaldeh\'{\i}do y el nitrato de bencilo (Akimoto et al. 1978; Klotz et al. 1998; Calvert et al. 2002; Atkinson y Arey 2003).
+Se sabe que los principales productos del radical bencilo en presencia de \ce{NO_x} son el benzaldeh\'{\i}do y el nitrato de bencilo (Akimoto et al. 1978; Klotz et al. 1998; Calvert et al. 2002; Atkinson y Arey 2003).
 \begin{figure}[htbp]
 \begin{center}
-%\includegraphics[width=0.97\textwidth]{Tolueno+OH+NOx.png }
+%\includegraphics[width=0.97\textwidth]{Tolueno+OH+\ce{NO_x}.png }
 \begin{picture}(100,40)
 \put( 0  ,27  ){\ce{OH +}}
 \put( 9  ,30  ){\line( 2, 1){4}}      % Enlace C-C sup izq(s)
@@ -581,21 +584,22 @@ De acuerdo con el esquema de reacci\'on presentado en la \textbf{Figura~\ref{Tol
 
 \subsection{Mecanismo de oxidaci\'on de aldeh\'{\i}dos con OH y NO$_3$}
 \index{aldehidos@aldeh\'{\i}dos!oxidacion@oxidaci\'on con OH y NO$_3$}
-Las reacciones de oxidaci\'on de aldeh\'{\i}dos con OH en presencia de \ce{NO_$x$} son muy importantes desde el punto de formar compuestos peculiares con fuerte toxicidad biol\'ogica llamados peroxiacilnitratos (PANs, \ce{RC(O)OONO2}). La reacci\'on inicial de OH y aldeh\'{\i}dos es la abstracci\'on del \'atomo de H que forma el grupo aldeh\'{\i}do para formar radicales acilo.
+Las reacciones de oxidaci\'on de aldeh\'{\i}dos con OH en presencia de \ce{NO_x} son muy importantes desde el punto de formar compuestos peculiares con fuerte toxicidad biol\'ogica llamados peroxiacilnitratos (PANs, \ce{RC(O)OONO2}). La reacci\'on inicial de OH y aldeh\'{\i}dos es la abstracci\'on del \'atomo de H que forma el grupo aldeh\'{\i}do para formar radicales acilo:
 
-\begin{eqnarray}
-\ce{CH3CHO + OH       & -> & CH3CO^. + H2O \nonumber\\
- CH3CO^. + O2             & ->[M] & CH3C(O)OO^. \label{VOC41}\\
- CH3C(O)OO^. + NO     &  -> &  CH3C(O)O^.  + NO2 \nonumber\\
- CH3C(O)OO^.  + NO2   & ->[M] &  CH3C(O)OONO2  \nonumber\\
- CH3C(O)O^.                  & -> &  CH3^. + CO2  \nonumber\\
-   CH3^. + O2                 & ->[M] & CH3O2   \nonumber\\
-  CH3O2 + NO                & -> &  CH3^. + NO2  \nonumber\\
-   CH3O + O2                 & -> & HCHO  \label{VOC42} }
-\end{eqnarray}
+\begin{align}
+\ce{CH3CHO + OH}       & \ce{-> CH3CO^. + H2O} \nonumber\\
+ \ce{CH3CO^. + O2}             & \ce{->[M] CH3C(O)OO^.} \label{VOC41}\\
+ \ce{CH3C(O)OO^. + NO}     &  \ce{-> CH3C(O)O^.  + NO2} \nonumber\\
+ \ce{CH3C(O)OO^.  + NO2}   & \ce{->[M] CH3C(O)OONO2}  \nonumber\\
+ \ce{CH3C(O)O^.}                  & \ce{-> CH3^. + CO2}  \nonumber\\
+   \ce{CH3^. + O2}                 & \ce{->[M] CH3O2}   \nonumber\\
+  \ce{CH3O2 + NO}                & \ce{-> CH3^. + NO2}  \nonumber\\
+   \ce{CH3O + O2}                 & \ce{-> HCHO}  \label{VOC42}
+\end{align}
+
 Estas v\'{\i}as de reacci\'on son paralelas a las de los alcanos mencionados anteriormente  y las reacciones (\textbf{Figura~\ref{butanOH}}) despu\'es de que se formen radicales \ce{CH3} en la reacci\'on  son las mismas que en los procesos de oxidaci\'on del metano descritos previamente. La caracter\'{\i}stica espec\'{\i}fica de las reacciones de oxidaci\'on de aldeh\'{\i}dos es la formaci\'on de nitratos de peroxiacilo metaestables a partir de la reacci\'on de radicales peroxiacilo con \ce{NO2} mediante reacci\'on (\ref{VOC41}). En el caso del acetaldeh\'{\i}do, se forma nitrato de peroxiacetilo, \ce{CH3C(O)OONO2}. Este compuesto se llama PAN (nitrato de peroxiacetilo)\index{PAN} y se sabe que tiene una toxicidad para las plantas mucho m\'as fuerte que el ozono. Un grupo de nitratos de peroxiacilo se denominan colectivamente PANs.
 
-La reacci\'on del aldeh\'{\i}do con \ce{NO3} es la abstracci\'on del \'atomo de H (Mora-Diez y Boyd, 2002), al igual que con el OH, y por ejemplo, en el caso del \ce{CH3CHO}
+La reacci\'on del aldeh\'{\i}do con \ce{NO3} es la abstracci\'on del \'atomo de H (Mora-Diez y Boyd, 2002), al igual que con el OH, y por ejemplo, en el caso del \ce{CH3CHO}:
 \reaction*{CH3CHO + NO3 -> CH3CO + HONO2}
 
 Por lo tanto, las reacciones siguientes son las mismas que la reacci\'on y las siguientes descritas anteriormente, y se forma \ce{HO2} mediante la reacci\'on (\ref{VOC42}). Por tanto, la reacci\'on del aldeh\'{\i}do y el \ce{NO3} es importante como fuente nocturna de radicales \ce{HO$_x$}.
