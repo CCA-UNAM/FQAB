@@ -87,7 +87,8 @@
     % Setup hyperref package
     \hypersetup{
       breaklinks=true,  % so long urls are correctly broken across lines
-      colorlinks=true,
+      colorlinks=false, % sin color en referencias (revision)
+      hidelinks,
       urlcolor=urlcolor,
       linkcolor=linkcolor,
       citecolor=citecolor,
@@ -142,10 +143,11 @@
 %%% << for report and book <<
 \newcommand\reactiontag%
   {\refstepcounter{reaction}\tag{\thereaction}}
+% Las reacciones usan el mismo contador que las ecuaciones: (cap.n)
 \newcommand\reaction@[2][]%
   {\begin{equation}\ce{#2}%
   \ifx\@empty#1\@empty\else\label{#1}\fi%
-  \reactiontag\end{equation}}
+  \end{equation}}
 \newcommand\reaction@nonumber[1]%
    {\begin{equation*}\ce{#1}\end{equation*}}
 \newcommand\reaction%
@@ -333,7 +335,10 @@
  \acro{COHb}{Carboxihemoglobina}
  \acro{CODATA}{Comit\'e de Datos para la Ciencia y Tecnolog\'{\i}a.}
  \acro{COV}{Compuestos Org\'anicos Vol\'atiles.}
-  \acro{DMS}{Dimetilsulfuro, sulfuro de dimetilo o metiltiometano.}
+  \acro{\ce{CH4}}{Metano.}
+  \acro{\ce{NO_x}}{\'Oxidos de nitr\'ogeno (NO y \ce{NO2}).}
+  \acro{\ce{O3}}{Ozono.}
+   \acro{DMS}{Dimetilsulfuro, sulfuro de dimetilo o metiltiometano.}
   \acro{DNA}{ \'acido desoxirribonucleico.}
   \acro{DU}{unidades Dobson, del ingl\'es}
  \acro{FEM}{Fuerza electro motriz}
