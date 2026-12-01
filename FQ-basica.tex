@@ -165,6 +165,13 @@
 \makeatletter
 % Citas entre parentesis "(Autor, a\~no)" en lugar de corchetes (estilo APA)
 \renewcommand{\@cite}[2]{({#1\if@tempswa , #2\fi})}
+% Separador "; " entre citas multiples: (A, 2000; B, 2006). babel (spanish)
+% envuelve \@citex y guarda la version de hyperref en \org@@citex; se parchea
+% esa (o \@citex si no existe). Si el parche falla, queda la coma original.
+\newcommand*{\FQ@citesep}[1]{%
+  \patchcmd{#1}{\def\@citea{,\penalty\@m\ }}{\def\@citea{;\penalty\@m\ }}%
+    {}{\PackageWarningNoLine{FQ-basica}{No se pudo cambiar el separador de citas}}}
+\AtBeginDocument{\ifdefined\org@@citex\FQ@citesep{\org@@citex}\else\FQ@citesep{\@citex}\fi}
 \makeatother
 \begin{document}
 \newcounter{cm}

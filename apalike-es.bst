@@ -2,6 +2,8 @@
 % Oren Patashnik), copiado de TeX Live 2026. Renombrado como exige la licencia.
 % Cambios (solo textos impresos; ordenamiento y logica de campos sin cambios):
 %   format.names y format.lab.names: " and " -> " y " (lista y etiquetas)
+%   format.names: sin coma antes de " y " con 3 o mas autores (se conserva
+%     la coma antes de " et~al.")
 %   format.editors: ", editors" -> ", editores"
 %   format.bvolume / format.crossref.editor: "volume"/"Volume" -> "vol."/"Vol.",
 %     " of " -> " de "
@@ -228,13 +230,14 @@ FUNCTION {format.names}
       nameptr #1 >
         { namesleft #1 >
             { ", " * t * }
-            { numnames #2 >
-                { "," * }
-                'skip$
-              if$
-              t "others" =
-                { " et~al." * }
-                { " y " * t * }
+            { t "others" =
+                { numnames #2 >                  % coma solo antes de "et~al."
+                    { "," * }
+                    'skip$
+                  if$
+                  " et~al." *
+                }
+                { " y " * t * }                  % sin coma antes de "y"
               if$
             }
           if$
