@@ -162,6 +162,10 @@
 \renewcommand{\spanishchaptername}{\textrm{Cap\'{\i}tulo}}
 \renewcommand{\spanishindexname}{\textrm{\'Indice alfab\'etico}}
 
+\makeatletter
+% Citas entre parentesis "(Autor, a\~no)" en lugar de corchetes (estilo APA)
+\renewcommand{\@cite}[2]{({#1\if@tempswa , #2\fi})}
+\makeatother
 \begin{document}
 \newcounter{cm}
 \setlength{\unitlength}{1mm}
