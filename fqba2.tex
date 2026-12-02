@@ -623,7 +623,7 @@ La reacciones en la fase gas se pueden clasificar dependiendo del n\'umero de re
 
 Una reacci\'on de primer orden es una reacci\'on qu\'{\i}mica en la que la velocidad de reacci\'on depende de la concentraci\'on de un solo reactivo elevado a la primera potencia. En otras palabras, la velocidad de la reacci\'on es directamente proporcional a la concentraci\'on del reactivo:
 	 \begin{equation*}
-	\frac{\mathrm{d}\textrm[A]}{\mathrm{d}t}=-k[\textrm{A}]
+	\frac{\mathrm{d}[A]}{\mathrm{d}t}=-k[A]
 	\end{equation*}
 
 Donde $\mathrm{d}[A]/\mathrm{d}t$ representa la velocidad de la reacci\'on, $k$ es la constante de velocidad y $[A]$ es la concentraci\'on del reactivo $A$. La constante de velocidad $k$ es una constante espec\'{\i}fica para una reacci\'on dada y depende de la naturaleza de la reacci\'on y de la temperatura.
@@ -636,12 +636,16 @@ Un ejemplo com\'un de una reacci\'on de primer orden es la descomposici\'on radi
 		\item[a) Fot\'olisis]  \ce{NO2 + h{\nu} -> NO + O {\cdot}}
 		\item[b) T\'ermicas] \ce{CH3COONO3 -> CH3-CO3 + NO2}
 	\end{description}
-Integrando la ecuaci\'on tenemos:
+Separando variables, la ecuaci\'on diferencial se escribe como $\mathrm{d}[A]/[A] = -k\,\mathrm{d}t$. Integrando ambos miembros, desde la concentraci\'on inicial $[A]_0$ en $t=0$ hasta $[A]$ en el tiempo $t$:
 	\begin{equation*}
-	\ln \textrm{A} = -kt
+	\int_{[A]_0}^{[A]} \frac{\mathrm{d}[A]}{[A]} = -k\int_0^{t}\mathrm{d}t \quad\Longrightarrow\quad \ln\frac{[A]}{[A]_0} = -kt
+	\end{equation*}
+o, de forma equivalente,
+	\begin{equation*}
+	\ln[A] = \ln[A]_0 - kt \qquad\text{y}\qquad [A] = [A]_0\, e^{-kt}
 	\end{equation*}
 
-\noindent donde las unidades de $k$ son $s^{-1}$ y de A  son mol\'eculas/cm$^3$
+\noindent La constante de integraci\'on corresponde a la concentraci\'on inicial $[A]_0$, y el cociente $[A]/[A]_0$ es adimensional, por lo que el argumento del logaritmo no tiene unidades. Las unidades de $k$ son $\mathrm{s}^{-1}$ y las de $[A]$, mol\'eculas/cm$^3$.
 	
 En resumen, una reacci\'on de primer orden es aquella en la que la velocidad de reacci\'on es directamente proporcional a la concentraci\'on de un solo reactivo elevado a la primera potencia. Estas reacciones se describen mediante una expresi\'on matem\'atica que muestra c\'omo la velocidad de reacci\'on var\'{\i}a con la concentraci\'on del reactivo. En el caso de una reacci\'on atmosf\'erica, la descomposici\'on del ozono puede considerarse como una reacci\'on de primer orden, donde la velocidad de descomposici\'on est\'a determinada principalmente por la concentraci\'on de ozono presente en la atm\'osfera.
 
@@ -723,15 +727,21 @@ Usando la f\'ormula logar\'{\i}tmica para las reacciones de primer orden:
 
 \noindent tendremos que: 
 
-$$\ln\frac{[A]_0}{2}=\ln[A]_0-k\cdot t_{1/2}$$
+\begin{equation*}
+\ln\frac{[A]_0}{2}=\ln[A]_0-k\cdot t_{1/2}
+\end{equation*}
 
 por lo que:
 
-$$\ln[A]_0-\ln2-\ln[A]_0=-k\cdot t_{1/2}$$
+\begin{equation*}
+\ln[A]_0-\ln2-\ln[A]_0=-k\cdot t_{1/2}
+\end{equation*}
 
 y nos queda que:
 
-$$t_{1/2}=\frac{-\ln2}{-k}=\frac{\ln2}{k}$$
+\begin{equation*}
+t_{1/2}=\frac{-\ln2}{-k}=\frac{\ln2}{k}
+\end{equation*}
 
 De esta expresi\'on, vemos que el tiempo de vida media es, en este caso, independiente de la concentraci\'on inicial. Por otra parte, se evidencia que la constante de velocidad espec\'{\i}fica tiene dimensiones de tiempo$^{-1}$y tambi\'en es independiente de la concentraci\'on inicial.
 
