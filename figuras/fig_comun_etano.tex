@@ -1,0 +1,17 @@
+% Macro comun para los fragmentos X-CH2-CH2-Y (figuras 9.3 y 9.4)
+% \etano{x}{y}{sustituyente C1}{sustituyente C2}{radical en C2: 1/0}
+\newcommand{\etano}[5]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \node (C1) at (0,0) {C};
+    \node (C2) at (1.3,0) {C};
+    \draw[gray] (C1) -- (C2);
+    \node (H1) at (-0.75,0.5) {H};  \draw[gray] (C1) -- (H1);
+    \node (H2) at (-0.75,-0.5) {H}; \draw[gray] (C1) -- (H2);
+    \node (H3) at (2.05,0.5) {H};   \draw[gray] (C2) -- (H3);
+    \node (H4) at (2.05,-0.5) {H};  \draw[gray] (C2) -- (H4);
+    \node[anchor=south] (S1) at (0,0.62) {#3}; \draw[gray] (C1) -- (0,0.62);
+    \ifx\relax#4\relax\else
+      \node[anchor=south] (S2) at (1.3,0.62) {#4}; \draw[gray] (C2) -- (1.3,0.62);
+    \fi
+    \ifnum#5=1 \fill (1.3,0.36) circle (0.035);\fi
+  \end{scope}}

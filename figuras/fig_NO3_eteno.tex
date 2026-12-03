@@ -1,0 +1,22 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage[version=4]{mhchem}
+\usepackage{tikz}
+\input{fig_comun_etano}
+\begin{document}
+\begin{tikzpicture}[font=\large, >=latex]
+  % Fila 1: adicion del NO3 al eteno
+  \node (R) at (0,0) {\ce{NO3 + C2H4}};
+  \draw[->,gray,thick] (1.3,0) -- (3.4,0);
+  \etano{4.9}{0}{\ce{ONO2}}{}{1}
+  % Fila 2: formacion del epoxido
+  \etano{0.75}{-2.6}{\ce{ONO2}}{}{1}
+  \draw[->,gray,thick] (3.3,-2.6) -- (5.4,-2.6);
+  \node (Ca) at (6.4,-2.6) {\ce{H2C}};
+  \node (Cb) at (8.0,-2.6) {\ce{CH2}};
+  \node (O)  at (7.2,-1.6) {O};
+  \draw[gray] (Ca) -- (Cb); \draw[gray] (Ca) -- (O); \draw[gray] (Cb) -- (O);
+  \node at (9.3,-2.6) {\ce{+ NO2}};
+\end{tikzpicture}
+\end{document}
