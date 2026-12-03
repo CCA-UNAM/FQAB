@@ -91,7 +91,9 @@ Using PostScript Fonts^^J^^J
 \font\tocfonts=\timesroman at 10pt
 
 %% Running heads
-\font\runningheadfont=\helvetica at6.5pt
+%% Cabeceras con NFSS/T1 (antes \font\runningheadfont=\helvetica at6.5pt): la fuente
+%% cruda phvr no tiene la \'I precompuesta de T1 y mostraba un acento roto en QUIMICA.
+\def\runningheadfont{\fontencoding{T1}\fontfamily{phv}\fontseries{m}\fontshape{n}\fontsize{6.5}{8}\selectfont}
 \font\foliofont=\helveticabold at 9pt
 
 %% Book Title, Half title page
