@@ -299,3 +299,12 @@ TSWLatexianTemp*
 # option is specified. Footnotes are the stored in a file with suffix Notes.bib.
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
+
+## Revisión 2026-11: macOS, PDF y archivos de diferencias, auxiliares de glosario
+.DS_Store
+diff_*.pdf
+diff_*.tex
+*.ist
+*.syg
+*.syi
+compile_error.log
