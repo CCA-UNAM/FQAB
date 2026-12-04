@@ -1,0 +1,27 @@
+\documentclass[10pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{pgfplots}
+\usepackage{pgfplotstable}
+\pgfplotsset{compat=1.16}
+\pgfplotstableread[col sep=comma,comment chars={\#}]{figuras/co2_mm_mlo.csv}\datos
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+  width=11.5cm, height=7cm,
+  xlabel={A\~no}, ylabel={Fracci\'on molar de CO$_2$ (ppm)},
+  xmin=1958, xmax=2027, ymin=310, ymax=440,
+  xtick={1960,1970,1980,1990,2000,2010,2020},
+  scaled ticks=false, tick label style={/pgf/number format/1000 sep={}},
+  grid=major, grid style={gray!25},
+  legend pos=north west, legend cell align=left,
+  legend style={font=\small, draw=none, fill=white, fill opacity=0.8, text opacity=1},
+  label style={font=\small}, tick label style={font=\small},
+]
+\addplot[blue!60!black, thin] table[x index=2, y index=3] {\datos};
+\addlegendentry{Promedio mensual}
+\addplot[red!80!black, thick] table[x index=2, y index=4] {\datos};
+\addlegendentry{Tendencia (sin ciclo estacional)}
+\end{axis}
+\end{tikzpicture}
+\end{document}
