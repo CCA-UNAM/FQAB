@@ -1,0 +1,20 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage[version=4]{mhchem}
+\usepackage{tikz}
+\input{fig_comun_etano}
+\begin{document}
+\begin{tikzpicture}[font=\large, >=latex]
+  % Aducto NO3-eteno + O2 -> radical peroxi
+  \etano{0.75}{0}{\ce{ONO2}}{}{1}
+  \draw[->,gray,thick] (3.3,0) -- (5.4,0) node[midway,above,black] {\ce{+ O2}};
+  \etano{6.9}{0}{\ce{ONO2}}{\ce{OO}\,$\cdot$}{0}
+  % Dos vias con NO
+  \draw[->,gray,thick] (7.3,-0.9) -- (5.8,-2.6) node[midway,left,black,xshift=-6pt] {\ce{+ NO}};
+  \draw[->,gray,thick] (8.7,-0.9) -- (10.2,-2.6) node[midway,right,black,xshift=6pt] {\ce{+ NO}};
+  \etano{4.6}{-3.7}{\ce{ONO2}}{\ce{ONO2}}{0}
+  \etano{9.6}{-3.7}{\ce{ONO2}}{\ce{O}\,$\cdot$}{0}
+  \node at (12.6,-3.7) {\ce{+ NO2}};
+\end{tikzpicture}
+\end{document}

@@ -67,6 +67,7 @@
 %% Graphicx.sty for Including PostScript .eps files
 
 \usepackage[pdftex]{graphicx}
+\usepackage[figuresright]{rotating} % sidewaysfigure para las figuras 9.11 y 9.12 (revisi\'on)
 \usepackage{epstopdf}
 \graphicspath{{figuras/}}
 
@@ -87,7 +88,8 @@
     % Setup hyperref package
     \hypersetup{
       breaklinks=true,  % so long urls are correctly broken across lines
-      colorlinks=true,
+      colorlinks=false, % sin color en referencias (revision)
+      hidelinks,
       urlcolor=urlcolor,
       linkcolor=linkcolor,
       citecolor=citecolor,
@@ -142,10 +144,11 @@
 %%% << for report and book <<
 \newcommand\reactiontag%
   {\refstepcounter{reaction}\tag{\thereaction}}
+% Las reacciones usan el mismo contador que las ecuaciones: (cap.n)
 \newcommand\reaction@[2][]%
   {\begin{equation}\ce{#2}%
   \ifx\@empty#1\@empty\else\label{#1}\fi%
-  \reactiontag\end{equation}}
+  \end{equation}}
 \newcommand\reaction@nonumber[1]%
    {\begin{equation*}\ce{#1}\end{equation*}}
 \newcommand\reaction%
@@ -160,6 +163,17 @@
 \renewcommand{\spanishchaptername}{\textrm{Cap\'{\i}tulo}}
 \renewcommand{\spanishindexname}{\textrm{\'Indice alfab\'etico}}
 
+\makeatletter
+% Citas entre parentesis "(Autor, a\~no)" en lugar de corchetes (estilo APA)
+\renewcommand{\@cite}[2]{({#1\if@tempswa , #2\fi})}
+% Separador "; " entre citas multiples: (A, 2000; B, 2006). babel (spanish)
+% envuelve \@citex y guarda la version de hyperref en \org@@citex; se parchea
+% esa (o \@citex si no existe). Si el parche falla, queda la coma original.
+\newcommand*{\FQ@citesep}[1]{%
+  \patchcmd{#1}{\def\@citea{,\penalty\@m\ }}{\def\@citea{;\penalty\@m\ }}%
+    {}{\PackageWarningNoLine{FQ-basica}{No se pudo cambiar el separador de citas}}}
+\AtBeginDocument{\ifdefined\org@@citex\FQ@citesep{\org@@citex}\else\FQ@citesep{\@citex}\fi}
+\makeatother
 \begin{document}
 \newcounter{cm}
 \setlength{\unitlength}{1mm}
@@ -207,7 +221,7 @@
 %% Off Print Info
 
 %% Add your info here:
-\offprintinfo{Procesos y Reacciones Atmosf\'ericas,\\ Primera Edici\'on}{Agustin Garc\'{\i}a }
+\offprintinfo{Procesos y Reacciones Atmosf\'ericas,\\ Primera Edici\'on}{Agust\'{\i}n Garc\'{\i}a }
 
 %% Can use \\ if title, and edition are too wide, ie,
 %% \offprintinfo{Survey Methodology,\\ Second Edition}{Robert M. Groves}
@@ -333,14 +347,17 @@
  \acro{COHb}{Carboxihemoglobina}
  \acro{CODATA}{Comit\'e de Datos para la Ciencia y Tecnolog\'{\i}a.}
  \acro{COV}{Compuestos Org\'anicos Vol\'atiles.}
-  \acro{DMS}{Dimetilsulfuro, sulfuro de dimetilo o metiltiometano.}
+  \acro{\ce{CH4}}{Metano.}
+  \acro{\ce{NO_x}}{\'Oxidos de nitr\'ogeno (NO y \ce{NO2}).}
+  \acro{\ce{O3}}{Ozono.}
+   \acro{DMS}{Dimetilsulfuro, sulfuro de dimetilo o metiltiometano.}
   \acro{DNA}{ \'acido desoxirribonucleico.}
   \acro{DU}{unidades Dobson, del ingl\'es}
  \acro{FEM}{Fuerza electro motriz}
- \acro{HAP}{Hidrocarburos Policiclicos Arom\'aticos.} 
+ \acro{HAP}{Hidrocarburos Polic\'{\i}clicos Arom\'aticos.} 
  \acro{IR}{Infrarrojo}
  \acro{IUPAC}{International Union of Pure and Applied Chemistry}
- \acro{MACR}{Metacroleina}
+ \acro{MACR}{Metacrole\'{\i}na}
  \acro{MEK}{Metil Etil Cetona}
  \acro{MVK}{Metil Vinil Cetona}
  \acro{NMVOC}{Compuestos org\'anicos No metano} 
@@ -546,7 +563,7 @@ En el texto se emplea el sistema de unidades SI (Sistema Internacional de Unidad
 
 %\printgloss{glsbase,fqba}
 
-\bibliographystyle{apalike}
+\bibliographystyle{apalike-es}
 \bibliography{bibliografia}
 \chapter*{Glosario}
 \printglossary[title=Glosario]

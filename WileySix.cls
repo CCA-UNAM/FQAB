@@ -898,7 +898,7 @@ This version is dated \currversion^^J^^J}
 
 \long\def\@makecaption#1#2{%
 \vskip\abovecaptionskip
-{\small\hyphenpenalty10000
+{\fontsize{10}{12}\selectfont\hyphenpenalty10000
 \ifx\@captype\xfigure
 \ifcontinued\global\advance\c@figure -1\fi
 \else
@@ -1484,7 +1484,7 @@ Instead write a standard LaTeX reference and use \string\cite
 
 %% Table fonts
 \def\tablefontsize{\small}
-\def\tablefootnotesize{\footnotesize}
+\def\tablefootnotesize{\small}
 
 %% References/Bibliography
 \def\bibfontsize{\small}
